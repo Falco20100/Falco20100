@@ -21,27 +21,11 @@ Welcome to my GitHub profile. I enjoy turning ideas into useful, reliable, and t
 
 ## 📌 Featured Projects
 
-<!-- Replace these placeholders with your best repositories. -->
 
-| Project | Description | Highlights |
-|---|---|---|
-| **Project One** | A brief description of what this project does. | Core technology or achievement |
-| **Project Two** | A brief description of what this project does. | Core technology or achievement |
-| **Project Three** | A brief description of what this project does. | Core technology or achievement |
 
-## 📊 GitHub Activity
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Falco20100&show_icons=true&theme=transparent&hide_border=true" alt="Falco20100's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Falco20100&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
 </p>
 
-## 🌐 Connect
-
-- 💼 **LinkedIn:** *Add your profile URL*
-- 🐦 **Social / X:** *Add your profile URL*
-- 🌍 **Portfolio / Website:** *Add your website URL*
-- 📫 **Email:** *Add your preferred contact email*
 
 ---
 
