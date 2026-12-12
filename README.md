@@ -46,4 +46,7 @@ My role covers the software that brings the robot to life: programming, testing,
 
 I'm open to collaboration and feedback, especially around MCP servers, Python tooling, and useful automation.
 
+- **GitHub:** [@Falco20100](https://github.com/Falco20100)
+- **Discord:** `Falco20100`
+
 If you find something here useful, a star helps and motivates me to keep building.
