@@ -13,6 +13,7 @@ I turn everyday problems into practical, reliable software. My work focuses on P
 - CLI utilities and automation
 - Game modding and smart-home tools
 - Transparent, parent-controlled monitoring software
+- Simulator game modding, especially SnowRunner
 
 ## Featured Projects
 
@@ -36,6 +37,7 @@ My role covers the software that brings the robot to life: programming, testing,
 
 ## Currently
 
+- Studying software development and systems programming
 - Refining and self-hosting MCP servers
 - Exploring practical automation for everyday life in Switzerland
 - Learning Rust and systems-level programming
